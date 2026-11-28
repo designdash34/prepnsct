@@ -1,0 +1,293 @@
+[
+  {
+    "order": 1,
+    "slug": "problem-solving",
+    "name": "Problem Solving",
+    "full": "Problem Solving & Analytical Skills",
+    "weight": 20,
+    "estimated_mcqs": 20,
+    "priority": "1st double time",
+    "vu_courses": [
+      "CS502",
+      "CS101"
+    ],
+    "topic_count_in_pdf_table": 16,
+    "topic_count_in_checklist": 16,
+    "study_focus": "Practise with timed MCQs. For every wrong answer, write down why the correct option is right trap options are the main danger in this area.",
+    "topics": [
+      "Introduction to Problem Solving",
+      "Problem Understanding & Analysis",
+      "Logical Reasoning Fundamentals",
+      "Algorithms & Flow Control",
+      "Data Representation & Abstraction",
+      "Pattern Recognition & Generalization",
+      "Mathematical & Quantitative Reasoning",
+      "Algorithmic Thinking",
+      "Critical Thinking & Decision Making",
+      "Debugging & Error Analysis",
+      "Complexity & Efficiency Awareness",
+      "Problem Solving Using Programming",
+      "Data-Driven Problem Solving",
+      "Creative & Innovative Thinking",
+      "Real-World Problem Solving",
+      "Communication & Documentation of Solutions"
+    ]
+  },
+  {
+    "order": 2,
+    "slug": "programming",
+    "name": "Programming Fundamentals",
+    "full": "Programming C++ / Java / Python",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS201",
+      "CS304"
+    ],
+    "topic_count_in_pdf_table": 16,
+    "topic_count_in_checklist": 14,
+    "study_focus": "Trace before you answer. Most traps hide in loop limits, operator precedence, and pointer / reference behaviour.",
+    "topics": [
+      "Programming Fundamentals",
+      "Data Types & Variables",
+      "Operators & Expressions",
+      "Control Structures",
+      "Functions / Methods",
+      "Input / Output Handling",
+      "Strings & Text Processing",
+      "Arrays & Collections",
+      "OOP (Object-Oriented Programming)",
+      "Memory & Pointers",
+      "Error & Exception Handling",
+      "File Handling",
+      "Recursion",
+      "Debugging & Code Tracing"
+    ]
+  },
+  {
+    "order": 3,
+    "slug": "dsa",
+    "name": "DSA",
+    "full": "Data Structures & Algorithms",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS301"
+    ],
+    "topic_count_in_pdf_table": 12,
+    "topic_count_in_checklist": 13,
+    "study_focus": "Make one comparison table: best, average and worst time for searching and sorting. It answers many MCQs directly.",
+    "topics": [
+      "Arrays",
+      "Linked Lists",
+      "Stacks",
+      "Queues",
+      "Trees & Binary Search Trees (BST)",
+      "Heaps",
+      "Graphs",
+      "Hashing",
+      "Searching",
+      "Sorting",
+      "Recursion",
+      "Complexity Analysis (Big-O)",
+      "Divide & Conquer / Greedy / DP Basics"
+    ]
+  },
+  {
+    "order": 4,
+    "slug": "databases",
+    "name": "Databases",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS403"
+    ],
+    "topic_count_in_pdf_table": 17,
+    "topic_count_in_checklist": 17,
+    "study_focus": "ACID properties, keys, joins and 1NF–BCNF appear again and again. Master them first.",
+    "topics": [
+      "Introduction to Database Systems",
+      "Database System Architecture",
+      "Data Models",
+      "Relational Database Concepts",
+      "Relational Algebra & Calculus",
+      "SQL",
+      "Advanced SQL",
+      "Database Design & Normalization",
+      "Transaction Management",
+      "Concurrency Control",
+      "Recovery Management",
+      "Indexing & File Organization",
+      "Query Processing & Optimization",
+      "Database Security",
+      "Distributed Databases",
+      "NoSQL & Modern Databases",
+      "Data Warehousing & Data Mining (Intro)"
+    ]
+  },
+  {
+    "order": 5,
+    "slug": "software-engineering",
+    "name": "Software Engineering",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS504",
+      "CS605"
+    ],
+    "topic_count_in_pdf_table": 16,
+    "topic_count_in_checklist": 10,
+    "study_focus": "Waterfall vs Agile, verification vs validation, and black-box vs white-box testing are classic trap pairs.",
+    "topics": [
+      "Process Models / SDLC",
+      "Agile & Scrum",
+      "Requirements Engineering",
+      "System Design & UML",
+      "Software Architecture",
+      "Testing Levels & Types",
+      "Quality Assurance",
+      "Project Management",
+      "Configuration Management",
+      "Maintenance"
+    ]
+  },
+  {
+    "order": 6,
+    "slug": "web-dev",
+    "name": "Web Dev",
+    "full": "Web Development",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS506"
+    ],
+    "topic_count_in_pdf_table": 17,
+    "topic_count_in_checklist": 8,
+    "study_focus": "HTTP methods and status codes, GET vs POST, and common tags / selectors / events are high-value basics.",
+    "topics": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Front-end Frameworks",
+      "Back-end Basics",
+      "APIs / REST",
+      "Web Security",
+      "Deployment"
+    ]
+  },
+  {
+    "order": 7,
+    "slug": "networks-cloud",
+    "name": "Networks & Cloud",
+    "full": "Computer Networks & Cloud Computing",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS601",
+      "CS610"
+    ],
+    "topic_count_in_pdf_table": 10,
+    "topic_count_in_checklist": 10,
+    "study_focus": "Learn the OSI layers in order with one protocol per layer, and practise subnetting by hand.",
+    "topics": [
+      "Data Communication",
+      "OSI & TCP/IP Models",
+      "IP Addressing & Subnetting",
+      "Routing & Switching",
+      "Transport / Application Protocols",
+      "Wireless Networks",
+      "Network Security Basics",
+      "Cloud Models IaaS / PaaS / SaaS",
+      "Virtualization",
+      "Cloud Deployment Models"
+    ]
+  },
+  {
+    "order": 8,
+    "slug": "ai-ml-data",
+    "name": "AI, ML & Data",
+    "full": "AI / ML & Data Analytics",
+    "weight": 10,
+    "estimated_mcqs": 10,
+    "priority": "High",
+    "vu_courses": [
+      "CS607"
+    ],
+    "topic_count_in_pdf_table": 17,
+    "topic_count_in_checklist": 17,
+    "study_focus": "Classification vs regression vs clustering, overfitting, and accuracy / precision / recall / F1 are the core scoring topics.",
+    "topics": [
+      "Introduction to AI, ML & Data Analytics",
+      "Mathematical Foundations",
+      "Python for AI & Data Analytics",
+      "Data Collection & Pre-processing",
+      "Exploratory Data Analysis (EDA)",
+      "Supervised Learning",
+      "Ensemble Learning",
+      "Unsupervised Learning",
+      "Model Evaluation & Validation",
+      "Feature Engineering & Selection",
+      "Deep Learning Fundamentals",
+      "Advanced Deep Learning",
+      "Natural Language Processing (NLP)",
+      "Computer Vision",
+      "Big Data Analytics (Introductory)",
+      "Model Deployment & MLOps Basics",
+      "AI Ethics, Security & Privacy"
+    ]
+  },
+  {
+    "order": 9,
+    "slug": "operating-systems",
+    "name": "Operating Systems",
+    "weight": 5,
+    "estimated_mcqs": 5,
+    "priority": "Half time",
+    "vu_courses": [
+      "CS604"
+    ],
+    "topic_count_in_pdf_table": 12,
+    "topic_count_in_checklist": 7,
+    "study_focus": "Practise FCFS, SJF and Round Robin waiting-time calculations, and learn the four deadlock conditions by heart.",
+    "topics": [
+      "Processes & Threads",
+      "CPU Scheduling",
+      "Synchronisation",
+      "Deadlocks",
+      "Memory Management",
+      "Virtual Memory",
+      "File Systems"
+    ]
+  },
+  {
+    "order": 10,
+    "slug": "cybersecurity",
+    "name": "Cybersecurity",
+    "full": "Cyber Security",
+    "weight": 5,
+    "estimated_mcqs": 5,
+    "priority": "Half time",
+    "vu_courses": [
+      "CS606",
+      "CS205"
+    ],
+    "topic_count_in_pdf_table": 16,
+    "topic_count_in_checklist": 7,
+    "study_focus": "Symmetric vs asymmetric encryption, hashing, phishing / malware types, and the CIA triad (confidentiality, integrity, availability).",
+    "topics": [
+      "Cryptography",
+      "Network Security",
+      "Web Security",
+      "Malware",
+      "Access Control",
+      "Digital Forensics",
+      "Security Attacks & Defences"
+    ]
+  }
+]

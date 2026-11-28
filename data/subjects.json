@@ -1,0 +1,14 @@
+[
+  {"slug": "programming", "name": "Programming Fundamentals", "weight": 10, "topics": []},
+  {"slug": "dsa", "name": "DSA", "weight": 10, "full": "Data Structures and Algorithms", "topics": []},
+  {"slug": "software-engineering", "name": "Software Engineering", "weight": 10, "topics": []},
+  {"slug": "databases", "name": "Databases", "weight": 10, "topics": []},
+  {"slug": "operating-systems", "name": "Operating Systems", "weight": 5, "topics": []},
+  {"slug": "networks-cloud", "name": "Networks & Cloud", "weight": 10, "topics": []},
+  {"slug": "web-dev", "name": "Web Dev", "weight": 10, "full": "Web Development", "topics": []},
+  {"slug": "ai-ml-data", "name": "AI, ML & Data", "weight": 10, "topics": []},
+  {"slug": "cybersecurity", "name": "Cybersecurity", "weight": 5, "topics": []},
+  {"slug": "problem-solving", "name": "Problem Solving", "weight": 20, "full": "Problem Solving and Analytical Skills",
+   "topics": ["Introduction to Problem Solving", "Problem Understanding & Analysis", "Logical Reasoning Fundamentals",
+              "Algorithms & Flow Control", "Data Representation & Abstraction", "Pattern Recognition & Generalization"]}
+]
