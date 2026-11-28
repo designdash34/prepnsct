@@ -428,6 +428,9 @@ home = f"""
    <p>Paper weightage</p><ul>{hero_weights}</ul><span>+ {len(subjects)-4} more areas</span>
   </div>
   <p class="hero-timer"><span aria-hidden="true">◷</span> Timed weighted mocks</p>
+  <aside class="card tryq" id="tryq" aria-live="polite">
+   <noscript><p>Turn on JavaScript to try a question.</p></noscript>
+  </aside>
  </div>
 </section>
 <section class="weight-ticker" aria-label="Paper subject weightage">

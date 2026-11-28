@@ -168,6 +168,22 @@
     });
   }
 
+  /* ---------- Home: try one now ---------- */
+  var tryHost = $('tryq');
+  if (tryHost && Q.length) {
+    var deck = shuffle(Q.filter(function (q) { return q.id !== 'nsct-2027-50'; })).slice(0, 10), di = 0;
+    (function show() {
+      var q = deck[di];
+      tryHost.innerHTML = '<div class="try-head"><span class="try-label"><i></i>Try one now</span><span class="try-count">' + (di + 1) + ' / ' + deck.length + '</span></div>' +
+        '<div class="try-progress"><i style="width:' + pct(di + 1, deck.length) + '%"></i></div>' +
+        '<div class="meta"><span><i class="subject-dot"></i>' + esc(subj[q.s].name) + '</span><span>' + esc(kindLabel(q.kind)) + '</span></div><div id="tq"></div>' +
+        '<div class="row"><small class="muted">Every answer comes with an explanation.</small>' +
+        '<button type="button" class="linkbtn" id="tskip">Skip</button></div>';
+      renderQuestion($('tq'), q, function () { $('tskip').textContent = 'Next question'; });
+      $('tskip').addEventListener('click', function () { di = (di + 1) % deck.length; show(); });
+    })();
+  }
+
   /* ---------- Practice ---------- */
   var pHost = $('practice-app');
   if (pHost) {
