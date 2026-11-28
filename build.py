@@ -267,6 +267,8 @@ def layout(url, title, desc, body, app=False, ld=None, index=True):
     og_img = (f'<meta property="og:image" content="{DOM}/og-image.png"><meta name="twitter:image" content="{DOM}/og-image.png">'
               if os.path.exists(f"{R}/static/og-image.png") else "")
     scripts = '<script src="/assets/nav.js" defer></script>'
+    if url == "/":
+        scripts += '<script src="/assets/home.js" defer></script>'
     if app == "subject":
         scripts += '<script src="/assets/subject.js" defer></script>'
     elif app == "prompts":
@@ -402,7 +404,7 @@ faq = [
      "No. PrepNSCT is an independent study site, not affiliated with HEC. Check official notices for exam rules and updates."),
 ]
 faq_items = "".join(
-    f'<article class="home-faq-item"><h3>{E(question)}</h3><p>{E(answer)}</p></article>'
+    f'<details class="home-faq-item" open><summary>{E(question)}</summary><p>{E(answer)}</p></details>'
     for question, answer in faq)
 home = f"""
 <section class="wrap hero">
