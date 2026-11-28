@@ -22,6 +22,7 @@ CFG = {
     "logo": "Prep<em>NSCT</em>",             # logo text; <em> part is shown in the accent italic
     "theme": "#F6F2E8",
 }
+SITE_URL = "https://prepnsct.vercel.app"
 # ----------------------------------------------
 
 E = html.escape
@@ -842,8 +843,8 @@ js_s = [{
 } for s in subjects]
 write("assets/questions.js", "window.SUBJECTS=" + json.dumps(js_s, ensure_ascii=False) + ";window.QUESTIONS=" + json.dumps(js_q, ensure_ascii=False) + ";")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-      "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
-write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {DOM}/sitemap.xml\n")
+      "".join(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
+write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
 if CFG["adsense"]:
     write("ads.txt", f"google.com, {CFG['adsense'].replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
 if excluded_questions:
