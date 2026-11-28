@@ -938,8 +938,9 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
 .resource-index h2{margin:0 0 .85rem;font:700 1.25rem/1.25 var(--sans);letter-spacing:-.03em}
 .resource-index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.6rem;margin:0;padding:0;list-style:none}
 .resource-index li{border-top:1px solid var(--line)}
-.resource-index a{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;align-items:center;gap:.55rem;min-height:3.3rem;padding:.45rem .25rem;text-decoration:none}
-.resource-index a:hover{background:var(--hl)}
+.resource-index a,.resource-index a:last-child{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;align-items:center;gap:.55rem;min-height:3.3rem;padding:.45rem .25rem;border:0;border-radius:0;background:transparent;color:var(--ink);text-decoration:none}
+.resource-index a:last-child:hover,.resource-index a:last-child:focus-visible{background:var(--hl);color:var(--ink)}
+.resource-index a:last-child:hover strong,.resource-index a:last-child:hover b,.resource-index a:last-child:focus-visible strong,.resource-index a:last-child:focus-visible b{color:var(--ink)}
 .resource-index a>span{color:var(--muted);font:600 .74rem var(--mono);font-variant-numeric:tabular-nums}
 .resource-index a strong{font-size:.88rem;line-height:1.3}
 .resource-index a b{font-size:.82rem;white-space:nowrap}
