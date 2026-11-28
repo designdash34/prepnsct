@@ -46,7 +46,7 @@
       "CS304"
     ],
     "topic_count_in_pdf_table": 16,
-    "topic_count_in_checklist": 14,
+    "topic_count_in_checklist": 16,
     "study_focus": "Trace before you answer. Most traps hide in loop limits, operator precedence, and pointer / reference behaviour.",
     "topics": [
       "Programming Fundamentals",
@@ -57,12 +57,14 @@
       "Input / Output Handling",
       "Strings & Text Processing",
       "Arrays & Collections",
-      "OOP (Object-Oriented Programming)",
-      "Memory & Pointers",
-      "Error & Exception Handling",
-      "File Handling",
-      "Recursion",
-      "Debugging & Code Tracing"
+      "Object-Oriented Programming (OOP)",
+      "Memory Management Concepts",
+      "Exception & Error Handling",
+      "Modules, Packages & Libraries",
+      "Advanced Programming Concepts",
+      "Concurrency & Parallelism (Introductory)",
+      "Debugging, Testing & Optimization",
+      "Software Development Practices"
     ]
   },
   {
@@ -77,22 +79,21 @@
       "CS301"
     ],
     "topic_count_in_pdf_table": 12,
-    "topic_count_in_checklist": 13,
+    "topic_count_in_checklist": 12,
     "study_focus": "Make one comparison table: best, average and worst time for searching and sorting. It answers many MCQs directly.",
     "topics": [
-      "Arrays",
-      "Linked Lists",
-      "Stacks",
-      "Queues",
-      "Trees & Binary Search Trees (BST)",
-      "Heaps",
-      "Graphs",
+      "Foundations of Data Structure and Algorithms",
+      "Linear Data Structures",
+      "Non-Linear Data Structures",
+      "Searching Algorithms",
+      "Sorting Algorithms",
       "Hashing",
-      "Searching",
-      "Sorting",
-      "Recursion",
-      "Complexity Analysis (Big-O)",
-      "Divide & Conquer / Greedy / DP Basics"
+      "Tree Algorithms",
+      "Graph Algorithms",
+      "Algorithm Design Techniques",
+      "Advanced Data Structures",
+      "String Algorithms",
+      "Complexity & Optimization"
     ]
   },
   {
@@ -114,7 +115,7 @@
       "Data Models",
       "Relational Database Concepts",
       "Relational Algebra & Calculus",
-      "SQL",
+      "Structured Query Language (SQL)",
       "Advanced SQL",
       "Database Design & Normalization",
       "Transaction Management",
@@ -125,7 +126,7 @@
       "Database Security",
       "Distributed Databases",
       "NoSQL & Modern Databases",
-      "Data Warehousing & Data Mining (Intro)"
+      "Data Warehousing & Data Mining (Introductory)"
     ]
   },
   {
@@ -140,19 +141,25 @@
       "CS605"
     ],
     "topic_count_in_pdf_table": 16,
-    "topic_count_in_checklist": 10,
+    "topic_count_in_checklist": 16,
     "study_focus": "Waterfall vs Agile, verification vs validation, and black-box vs white-box testing are classic trap pairs.",
     "topics": [
-      "Process Models / SDLC",
-      "Agile & Scrum",
-      "Requirements Engineering",
-      "System Design & UML",
+      "Introduction to Software Engineering",
+      "Software Process Models",
+      "Agile Software Development",
+      "Software Requirements Engineering",
+      "Software Project Management",
+      "Software Design",
       "Software Architecture",
-      "Testing Levels & Types",
-      "Quality Assurance",
-      "Project Management",
-      "Configuration Management",
-      "Maintenance"
+      "User Interface Design",
+      "Software Implementation & Coding",
+      "Software Testing",
+      "Software Maintenance & Evolution",
+      "Software Quality Assurance",
+      "Software Metrics & Measurement",
+      "Software Configuration Management",
+      "Software Risk Management",
+      "Software Security Engineering"
     ]
   },
   {
@@ -167,17 +174,26 @@
       "CS506"
     ],
     "topic_count_in_pdf_table": 17,
-    "topic_count_in_checklist": 8,
+    "topic_count_in_checklist": 17,
     "study_focus": "HTTP methods and status codes, GET vs POST, and common tags / selectors / events are high-value basics.",
     "topics": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Front-end Frameworks",
-      "Back-end Basics",
-      "APIs / REST",
+      "Introduction to Web Development",
+      "Web Architecture & Protocols",
+      "HTML Fundamentals",
+      "CSS Fundamentals",
+      "Advanced CSS & Responsive Design",
+      "JavaScript Fundamentals",
+      "Advanced JavaScript",
+      "Frontend Frameworks & Libraries",
+      "Backend Development Fundamentals",
+      "Server-Side Programming",
+      "Databases for Web Applications",
       "Web Security",
-      "Deployment"
+      "Web Performance & Optimization",
+      "Web Testing & Debugging",
+      "Deployment & Hosting",
+      "Web APIs & Integration",
+      "Modern Web Development Practices"
     ]
   },
   {
@@ -197,15 +213,15 @@
     "study_focus": "Learn the OSI layers in order with one protocol per layer, and practise subnetting by hand.",
     "topics": [
       "Data Communication",
-      "OSI & TCP/IP Models",
-      "IP Addressing & Subnetting",
-      "Routing & Switching",
-      "Transport / Application Protocols",
+      "Computer Networks",
+      "Data Link Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Application Layer",
       "Wireless Networks",
-      "Network Security Basics",
-      "Cloud Models IaaS / PaaS / SaaS",
-      "Virtualization",
-      "Cloud Deployment Models"
+      "Cloud Computing",
+      "Network Security (Networks Perspective)",
+      "Next Generation Networks"
     ]
   },
   {
@@ -253,16 +269,21 @@
       "CS604"
     ],
     "topic_count_in_pdf_table": 12,
-    "topic_count_in_checklist": 7,
+    "topic_count_in_checklist": 12,
     "study_focus": "Practise FCFS, SJF and Round Robin waiting-time calculations, and learn the four deadlock conditions by heart.",
     "topics": [
-      "Processes & Threads",
+      "Introduction to Operating Systems",
+      "Operating System Structures",
+      "Process Management",
       "CPU Scheduling",
-      "Synchronisation",
+      "Thread Management",
+      "Concurrency & Synchronization",
       "Deadlocks",
       "Memory Management",
-      "Virtual Memory",
-      "File Systems"
+      "File System Management",
+      "Secondary Storage Management",
+      "Input / Output Systems",
+      "Protection & Security"
     ]
   },
   {
@@ -278,16 +299,25 @@
       "CS205"
     ],
     "topic_count_in_pdf_table": 16,
-    "topic_count_in_checklist": 7,
+    "topic_count_in_checklist": 16,
     "study_focus": "Symmetric vs asymmetric encryption, hashing, phishing / malware types, and the CIA triad (confidentiality, integrity, availability).",
     "topics": [
-      "Cryptography",
+      "Introduction to Cyber Security",
+      "Security Fundamentals & Principles",
+      "Cryptography Basics",
       "Network Security",
-      "Web Security",
-      "Malware",
-      "Access Control",
+      "Operating System Security",
+      "Web Application Security",
+      "Malware & Attack Techniques",
+      "Authentication & Access Control",
+      "Secure Software Development",
+      "Wireless & Mobile Security",
+      "Cloud & Virtualization Security",
       "Digital Forensics",
-      "Security Attacks & Defences"
+      "Incident Response & Management",
+      "Security Monitoring & Auditing",
+      "Cyber Laws & Ethics",
+      "Emerging Trends in Cyber Security"
     ]
   }
 ]
