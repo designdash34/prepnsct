@@ -516,7 +516,9 @@ home = f"""
 """
 ld_home = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": DOM + "/",
             "description": f"{CFG['exam_short']} MCQs with explanations and weighted mock tests."},
-           {"@context": "https://schema.org", "@type": "EducationalOrganization", "name": NAME, "url": DOM + "/"},
+           {"@context": "https://schema.org", "@type": "EducationalOrganization", "name": NAME, "url": DOM + "/",
+            "description": f"Independent study resource for the {CFG['exam_short']}, with subject-wise practice MCQs and weighted mock tests.",
+            "email": CFG["email"], "telephone": CFG["phone"]},
            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
 write("index.html", layout("/", f"{CFG['exam_short']} MCQs and Mock Tests | {NAME}",
@@ -847,6 +849,29 @@ write("assets/questions.js", "window.SUBJECTS=" + json.dumps(js_s, ensure_ascii=
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
       "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
 write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {DOM}/sitemap.xml\n")
+subject_links = "\n".join(
+    f"- [{s['name']} practice]({DOM}/subjects/{s['slug']}/): topics, paper weightage, MCQs and explanations."
+    for s in subjects)
+write("llms.txt", f"""# {NAME}
+
+> Independent study resource for the {CFG['exam_short']}. Provides {n_q:,} subject-wise practice MCQs with explanations, the {len(subjects)}-area outline, and weighted mock tests. Not affiliated with an examination authority.
+
+## Main pages
+- [Home]({DOM}/): Overview of study resources and how practice works.
+- [Syllabus]({DOM}/syllabus/): Competency areas, named topics and paper weightage.
+- [Practice]({DOM}/practice/): Build subject-wise or timed mixed practice sets.
+- [Exam guide]({DOM}/exam-guide/): Study approach and common questions.
+- [About]({DOM}/about/): About the independent study project.
+- [Contact]({DOM}/contact/): Report an answer issue or suggest a topic.
+
+## Subject practice
+{subject_links}
+
+## Notes
+- Question pages include answers and explanations in their HTML.
+- Confirm exam dates, format and rules through official announcements.
+- Student progress is stored in the user's browser; no account is required.
+""")
 if CFG["adsense"]:
     write("ads.txt", f"google.com, {CFG['adsense'].replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
 if excluded_questions:

@@ -1,0 +1,28 @@
+# PrepNSCT
+
+> Independent study resource for the HEC NSCT. Provides 2,096 subject-wise practice MCQs with explanations, the 10-area outline, and weighted mock tests. Not affiliated with an examination authority.
+
+## Main pages
+- [Home](https://prepnsct.vercel.app/): Overview of study resources and how practice works.
+- [Syllabus](https://prepnsct.vercel.app/syllabus/): Competency areas, named topics and paper weightage.
+- [Practice](https://prepnsct.vercel.app/practice/): Build subject-wise or timed mixed practice sets.
+- [Exam guide](https://prepnsct.vercel.app/exam-guide/): Study approach and common questions.
+- [About](https://prepnsct.vercel.app/about/): About the independent study project.
+- [Contact](https://prepnsct.vercel.app/contact/): Report an answer issue or suggest a topic.
+
+## Subject practice
+- [Problem Solving practice](https://prepnsct.vercel.app/subjects/problem-solving/): topics, paper weightage, MCQs and explanations.
+- [Programming Fundamentals practice](https://prepnsct.vercel.app/subjects/programming/): topics, paper weightage, MCQs and explanations.
+- [DSA practice](https://prepnsct.vercel.app/subjects/dsa/): topics, paper weightage, MCQs and explanations.
+- [Databases practice](https://prepnsct.vercel.app/subjects/databases/): topics, paper weightage, MCQs and explanations.
+- [Software Engineering practice](https://prepnsct.vercel.app/subjects/software-engineering/): topics, paper weightage, MCQs and explanations.
+- [Web Dev practice](https://prepnsct.vercel.app/subjects/web-dev/): topics, paper weightage, MCQs and explanations.
+- [Networks & Cloud practice](https://prepnsct.vercel.app/subjects/networks-cloud/): topics, paper weightage, MCQs and explanations.
+- [AI, ML & Data practice](https://prepnsct.vercel.app/subjects/ai-ml-data/): topics, paper weightage, MCQs and explanations.
+- [Operating Systems practice](https://prepnsct.vercel.app/subjects/operating-systems/): topics, paper weightage, MCQs and explanations.
+- [Cybersecurity practice](https://prepnsct.vercel.app/subjects/cybersecurity/): topics, paper weightage, MCQs and explanations.
+
+## Notes
+- Question pages include answers and explanations in their HTML.
+- Confirm exam dates, format and rules through official announcements.
+- Student progress is stored in the user's browser; no account is required.
