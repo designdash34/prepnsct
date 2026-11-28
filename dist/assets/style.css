@@ -33,7 +33,7 @@ p{margin:0 0 1em;max-width:68ch}
 .logo em{font-weight:500}
 .logo:hover{background:none}
 .brand-mark{display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:.42rem;background:var(--ink);color:var(--accent);font:700 1.05rem/1 var(--sans);letter-spacing:-.04em}
-.nav-toggle{display:none;align-items:center;justify-content:center;gap:.65rem;min-height:2.55rem;padding:.45rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:600 .85rem var(--sans);cursor:pointer}
+.nav-toggle{display:none;align-items:center;justify-content:center;gap:.65rem;min-height:2.75rem;padding:.45rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:600 .85rem var(--sans);cursor:pointer}
 .nav-toggle-icon{display:grid;gap:4px;width:1.05rem}
 .nav-toggle-icon span{display:block;width:100%;height:2px;border-radius:2px;background:currentColor;transition:transform .18s ease,opacity .18s ease}
 .nav-toggle[aria-expanded="true"] .nav-toggle-icon span:first-child{transform:translateY(6px) rotate(45deg)}
@@ -126,7 +126,7 @@ nav a:last-child:hover,nav a:last-child[aria-current]{border-color:var(--ink)}
 .work-title{margin:0 0 2rem;font:700 clamp(2.5rem,4.2vw,3.55rem)/1.04 var(--sans);letter-spacing:-.065em}
 .work-title>span{display:block}
 .work-grid{display:grid;grid-template-columns:1.7fr .9fr;gap:1rem}
-.work-card{display:flex;flex-direction:column;min-height:21rem;padding:1.55rem;border:1px solid var(--line);border-radius:1.4rem;background:var(--paper)}
+.work-card{display:flex;min-width:0;flex-direction:column;min-height:21rem;padding:1.55rem;border:1px solid var(--line);border-radius:1.4rem;background:var(--paper)}
 .weighted-card{background:var(--ink);border-color:var(--ink);color:var(--on-dark)}
 .work-icon{display:grid;place-items:center;width:2.8rem;height:2.8rem;margin-bottom:1.05rem;border-radius:.75rem;background:var(--accent);color:var(--ink)}
 .work-icon svg{width:1.35rem;height:1.35rem}
@@ -710,7 +710,7 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
   .hero-timer{top:0;right:0}
   .tryq{margin-inline:auto;min-height:0}
   .stats{grid-template-columns:repeat(2,auto)}
-  .work-grid{grid-template-columns:1fr}
+  .work-grid{grid-template-columns:minmax(0,1fr)}
   .work-card{min-height:18rem}
   .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .feature-card:last-child{grid-column:span 2}
@@ -769,6 +769,7 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
   .bar nav#primary-nav a[aria-current]{font-weight:700}
 }
 @media (max-width:560px){
+  .weight-ticker{transform:none}
   .not-found-page{gap:1.2rem;padding:1.5rem 0 2.5rem}
   .not-found-mark{min-height:12.5rem;padding:1.3rem;border-radius:1rem}
   .not-found-mark span{font-size:clamp(5rem,24vw,7rem)}
@@ -869,7 +870,7 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
   .practice-style-section .practice-segment>span{min-height:3.45rem;padding:.65rem 2.1rem .65rem .7rem;font-size:.82rem}
   .practice-style-section .practice-segment>span::before{right:.65rem}
   .practice-style-section .practice-segment>span::after{right:.98rem}
-  .weight-chart{gap:.25rem;height:9rem}
+  .weight-chart{grid-template-columns:repeat(10,minmax(2.75rem,1fr));gap:.25rem;width:100%;height:9rem;min-width:0;overflow-x:auto}
   .weight-column-value{font-size:.55rem}
   .weight-column small{font-size:.52rem}
   .syl-page{padding-top:1.5rem}

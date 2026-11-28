@@ -22,6 +22,7 @@ CFG = {
     "logo": "Prep<em>NSCT</em>",             # logo text; <em> part is shown in the accent italic
     "theme": "#F6F2E8",
 }
+INDEXNOW_KEY = "d2df546b70234521a146586d9193bfb0"
 # ----------------------------------------------
 
 E = html.escape
@@ -848,7 +849,8 @@ js_s = [{
 write("assets/questions.js", "window.SUBJECTS=" + json.dumps(js_s, ensure_ascii=False) + ";window.QUESTIONS=" + json.dumps(js_q, ensure_ascii=False) + ";")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
       "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
-write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {DOM}/sitemap.xml\n")
+write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOM}/sitemap.xml\n")
+write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY + "\n")
 subject_links = "\n".join(
     f"- [{s['name']} practice]({DOM}/subjects/{s['slug']}/): topics, paper weightage, MCQs and explanations."
     for s in subjects)
