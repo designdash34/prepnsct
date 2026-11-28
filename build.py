@@ -181,6 +181,8 @@ def question_kind(value):
 
 with open(f"{R}/data/nsct-outline-2027.json", encoding="utf-8") as f:
     subjects = sorted(json.load(f), key=lambda s: s["order"])
+with open(f"{R}/data/master-resources-2027.json", encoding="utf-8") as f:
+    master_resources = json.load(f)
 with open(f"{R}/data/nsct-prompts-2027.json", encoding="utf-8") as f:
     prompts = json.load(f)
 with open(f"{R}/data/mcqs_data.json", encoding="utf-8") as f:
@@ -278,7 +280,7 @@ def layout(url, title, desc, body, app=False, ld=None, index=True):
         scripts += '<script src="/assets/questions.js"></script><script src="/assets/app.js" defer></script>'
     nav = "".join(
         f'<a href="{h}"{" aria-current=\"page\"" if h == url else ""}>{t}</a>'
-        for h, t in (("/", "Home"), ("/syllabus/", "Syllabus"), ("/prompts/", "Prompts"),
+        for h, t in (("/", "Home"), ("/syllabus/", "Syllabus"), ("/resources/", "Resources"), ("/prompts/", "Prompts"),
                      ("/practice/", "Practice"), ("/dashboard/", "Your progress")))
     return f"""<!doctype html>
 <html lang="en"><head>
@@ -308,7 +310,7 @@ def layout(url, title, desc, body, app=False, ld=None, index=True):
 <div class="foot-brand"><a class="logo" href="/"><span class="brand-mark" aria-hidden="true">P</span><span>{CFG['logo']}</span></a>
 <p>Practice for the {E(CFG['exam'])}.</p>
 <p class="small">Independent study site. Not affiliated with any examination authority.</p></div>
-<div><h2>Study</h2><a href="/syllabus/">Syllabus</a><a href="/prompts/">Prompts</a><a href="/practice/">Practice</a><a href="/dashboard/">Your progress</a></div>
+<div><h2>Study</h2><a href="/syllabus/">Syllabus</a><a href="/resources/">Resources</a><a href="/prompts/">Prompts</a><a href="/practice/">Practice</a><a href="/dashboard/">Your progress</a></div>
 <div><h2>Information</h2><a href="/exam-guide/">Exam guide</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
 <div class="foot-connect"><h2>Connect</h2><a href="mailto:{E(CFG['email'])}">{E(CFG['email'])}</a><a href="tel:{E(CFG['phone'])}">{E(CFG['phone'])}</a>
 <div class="foot-socials" role="group" aria-label="Social profiles">{FOOTER_SOCIAL_LINKS}</div></div>
@@ -703,6 +705,48 @@ info("/prompts/", "NSCT 2027 Prompts",
      '<h2 id="prompt-list-title">Choose a prompt</h2>' + prompt_entries + '</section>',
      page_class="prompt-page", app="prompts")
 
+resource_index = "".join(
+    f'<li><a href="#resource-{E(subject["slug"])}"><span>{i:02d}</span>'
+    f'<strong>{E(subject["name"])}</strong><b>{subject["weight"]}%</b></a></li>'
+    for i, subject in enumerate(master_resources, 1))
+resource_sections = []
+for i, subject in enumerate(master_resources, 1):
+    resource_groups = []
+    for group in subject["groups"]:
+        resource_items = []
+        for item in group["items"]:
+            item_details = f'<p>{E(item["title"])}</p>' if item["title"] else ""
+            if item["description"]:
+                item_details += f'<p class="resource-item-description">{E(item["description"])}</p>'
+            resource_items.append(
+                f'<li>{item_details}<a href="{E(item["url"])}" target="_blank" '
+                f'rel="noopener noreferrer">{E(item["link"])}'
+                '<span aria-hidden="true"> ↗</span></a></li>')
+        resource_items = "".join(resource_items)
+        group_description = (
+            f'<p class="resource-group-description">{E(group["description"])}</p>'
+            if group.get("description") else "")
+        resource_groups.append(
+            f'<article class="resource-group"><p class="resource-category">{E(group["category"])}</p>'
+            f'<h3>{E(group["heading"])}</h3>{group_description}'
+            f'<ul>{resource_items}</ul></article>')
+    resource_sections.append(
+        f'<section class="resource-subject" id="resource-{E(subject["slug"])}" '
+        f'aria-labelledby="resource-heading-{E(subject["slug"])}">'
+        f'<header><p>File {i:02d} <span aria-hidden="true">/</span> {subject["weight"]}% of the paper</p>'
+        f'<h2 id="resource-heading-{E(subject["slug"])}">{E(subject["name"])}</h2></header>'
+        f'<div class="resource-grid">{"".join(resource_groups)}</div></section>')
+info("/resources/", "NSCT Study Resources",
+     "Direct video courses and practice links for all 10 NSCT subjects, in English and Hindi or Urdu.",
+     "Study resources for every subject",
+     '<p class="resources-lede">Video courses and practice links for all 10 subjects, grouped by language and topic.</p>'
+     '<p class="resource-source">These direct links come from File 00. Topic-specific references are also listed in each subject file. '
+     '<a href="/NSCT_File_00_Master-Resources.pdf" download>Download the original PDF</a>.</p>'
+     '<nav class="resource-index" aria-label="Jump to a subject"><h2>Jump to a subject</h2>'
+     f'<ol>{resource_index}</ol></nav>'
+     + "".join(resource_sections),
+     page_class="resources-page")
+
 info("/exam-guide/", "Exam Guide and FAQ", f"How to prepare for the {CFG['exam_short']} with this site: study approach and common questions.",
      "Exam guide",
      f'<section class="guide-hero" aria-labelledby="guide-hero-title"><div class="guide-hero-copy">'
@@ -837,6 +881,9 @@ shutil.copytree(f"{R}/static", OUT, dirs_exist_ok=True)
 shutil.copytree(f"{R}/public", OUT, dirs_exist_ok=True)
 if os.path.isfile(PROMPTS_PDF_SOURCE):
     shutil.copy2(PROMPTS_PDF_SOURCE, PROMPTS_PDF_OUTPUT)
+master_resources_pdf = os.path.join(R, "NSCT_File_00_Master-Resources.pdf")
+if os.path.isfile(master_resources_pdf):
+    shutil.copy2(master_resources_pdf, os.path.join(OUT, "NSCT_File_00_Master-Resources.pdf"))
 js_q = [{
     "id": q["id"], "s": q["s"], "kind": q["kind"], "q": q["q"],
     "o": q["o"], "a": q["a"], "e": q["e"], "eh": render_markdown(q["e"]),
@@ -861,6 +908,7 @@ write("llms.txt", f"""# {NAME}
 ## Main pages
 - [Home]({DOM}/): Overview of study resources and how practice works.
 - [Syllabus]({DOM}/syllabus/): Competency areas, named topics and paper weightage.
+- [Resources]({DOM}/resources/): Video courses and practice links for all 10 NSCT subjects.
 - [Practice]({DOM}/practice/): Build subject-wise or timed mixed practice sets.
 - [Exam guide]({DOM}/exam-guide/): Study approach and common questions.
 - [About]({DOM}/about/): About the independent study project.

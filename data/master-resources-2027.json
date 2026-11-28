@@ -1,0 +1,704 @@
+[
+  {
+    "slug": "problem-solving",
+    "name": "Problem Solving & Analytical Skills",
+    "weight": 20,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "CS50x 2025 & NeetCode",
+        "items": [
+          {
+            "title": "CS50x 2026 · Harvard Full Course (Computational Thinking)",
+            "description": "",
+            "link": "Open CS50x 2026 Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6"
+          },
+          {
+            "title": "NeetCode · Structured Problem Solving Patterns",
+            "description": "",
+            "link": "Open NeetCode Patterns Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLot-Xpze53leF0FeHz2X0aG3zd0mr1AW_"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Striver & Apna College",
+        "items": [
+          {
+            "title": "Striver A2Z · Full Logic Building & Problem Solving (Hindi)",
+            "description": "",
+            "link": "Open Striver A2Z Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+          },
+          {
+            "title": "Apna College · How to build Strong Programming Logic (Hindi)",
+            "description": "",
+            "link": "Open Apna College Logic Video",
+            "url": "https://www.youtube.com/watch?v=3xC0F9bj9FU"
+          }
+        ]
+      },
+      {
+        "category": "Practice · HackerRank",
+        "heading": "Problem Solving Track",
+        "description": "Algorithms and logic problems with instant feedback.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open HackerRank Problem Solving",
+            "url": "https://www.hackerrank.com/domains/algorithms"
+          }
+        ]
+      },
+      {
+        "category": "Practice · LeetCode",
+        "heading": "Easy Problems · Best Starting Point",
+        "description": "Filtered by Easy difficulty. Start here.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open LeetCode Easy Problems",
+            "url": "https://leetcode.com/problemset/?difficulty=EASY"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "programming",
+    "name": "Programming (C++ / Java / Python)",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "freeCodeCamp · Python & C++ Full Courses",
+        "items": [
+          {
+            "title": "Python for Beginners · 12 Hour Full Course",
+            "description": "",
+            "link": "Open Python Full Course",
+            "url": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+          },
+          {
+            "title": "C++ Full Course for Beginners",
+            "description": "",
+            "link": "Open C++ Full Course",
+            "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Code With Harry · Python & C++ (Hindi)",
+        "items": [
+          {
+            "title": "Python Full Course in Hindi",
+            "description": "",
+            "link": "Open Python Hindi Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg"
+          },
+          {
+            "title": "C++ Full Course in Hindi",
+            "description": "",
+            "link": "Open C++ Hindi Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLu0W_9lII9agpFUAlPFe_VNSlXW5uE0YL"
+          }
+        ]
+      },
+      {
+        "category": "Practice · HackerRank",
+        "heading": "Python / Java / C++ Practice",
+        "description": "Language-specific challenges with graded levels.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Python Practice",
+            "url": "https://www.hackerrank.com/domains/python"
+          },
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Java Practice",
+            "url": "https://www.hackerrank.com/domains/java"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Replit",
+        "heading": "Code Any Language in Your Browser",
+        "description": "No installation. Run Python or C++ instantly.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Python on Replit",
+            "url": "https://replit.com/languages/python3"
+          },
+          {
+            "title": "",
+            "description": "",
+            "link": "Open C++ on Replit",
+            "url": "https://replit.com/languages/cpp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dsa",
+    "name": "Data Structures & Algorithms",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "Abdul Bari & NeetCode",
+        "items": [
+          {
+            "title": "Abdul Bari · Complete Algorithms Course (Best DSA on YouTube)",
+            "description": "",
+            "link": "Open Abdul Bari Algorithms Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O"
+          },
+          {
+            "title": "NeetCode · DSA Patterns with Visual Explanations",
+            "description": "",
+            "link": "Open NeetCode DSA Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLot-Xpze53leF0FeHz2X0aG3zd0mr1AW_"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Striver & Code With Harry",
+        "items": [
+          {
+            "title": "Striver A2Z · Most Comprehensive DSA Course (Hindi)",
+            "description": "",
+            "link": "Open Striver A2Z DSA Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+          },
+          {
+            "title": "Code With Harry · DSA in Hindi",
+            "description": "",
+            "link": "Open CWH DSA Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLu0W_9lII9ahIappRPN0MCAgtOu3lQjQi"
+          }
+        ]
+      },
+      {
+        "category": "Practice · LeetCode",
+        "heading": "DSA Problem Set",
+        "description": "Filter by topic, including arrays, trees, graphs and DP.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open LeetCode DSA Problems",
+            "url": "https://leetcode.com/problemset/"
+          }
+        ]
+      },
+      {
+        "category": "Practice · VisuAlgo",
+        "heading": "Visualize Algorithms Step by Step",
+        "description": "See sorting, graphs and trees animated interactively.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open VisuAlgo",
+            "url": "https://visualgo.net/en"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "databases",
+    "name": "Databases",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "freeCodeCamp · SQL & Database Design",
+        "items": [
+          {
+            "title": "SQL Full Course for Beginners · 4 Hours",
+            "description": "",
+            "link": "Open SQL Full Course",
+            "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY"
+          },
+          {
+            "title": "Database Design & Normalization Full Course",
+            "description": "",
+            "link": "Open Database Design Course",
+            "url": "https://www.youtube.com/watch?v=ztHopE5Wnpc"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Gate Smashers & Code With Harry",
+        "items": [
+          {
+            "title": "Gate Smashers · Full DBMS Course in Hindi",
+            "description": "",
+            "link": "Open Gate Smashers DBMS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y"
+          },
+          {
+            "title": "Code With Harry · SQL Tutorial in Hindi",
+            "description": "",
+            "link": "Open CWH SQL Tutorial",
+            "url": "https://youtu.be/yE6tIle64tU?si=Z5qc4VRUvaLMnLVC"
+          }
+        ]
+      },
+      {
+        "category": "Practice · SQLZoo",
+        "heading": "Interactive SQL in Browser",
+        "description": "Run real SQL queries directly. No setup needed.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open SQLZoo Tutorial",
+            "url": "https://sqlzoo.net/wiki/SQL_Tutorial"
+          }
+        ]
+      },
+      {
+        "category": "Practice · LeetCode SQL",
+        "heading": "Database Problems",
+        "description": "SQL problems sorted by difficulty.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open LeetCode SQL Problems",
+            "url": "https://leetcode.com/problemset/?topicSlugs=database&difficulty=EASY"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "software-engineering",
+    "name": "Software Engineering",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "Fireship & freeCodeCamp",
+        "items": [
+          {
+            "title": "Fireship · Software Design Patterns (Fast & Clear)",
+            "description": "",
+            "link": "Open Design Patterns Course (Fireship)",
+            "url": "https://www.youtube.com/watch?v=tv-_1er1mWI"
+          },
+          {
+            "title": "CrashCourse · Software Engineering Crash Course",
+            "description": "",
+            "link": "Open SE Crash Course",
+            "url": "https://www.youtube.com/watch?v=O753uuutqH8"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Gate Smashers & Apna College",
+        "items": [
+          {
+            "title": "Gate Smashers · Software Engineering Topics in Hindi",
+            "description": "",
+            "link": "Open Gate Smashers SE Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2"
+          },
+          {
+            "title": "5 Minutes Engineering · Software Engineering",
+            "description": "",
+            "link": "5 Minutes Engineering SE One Shot",
+            "url": "https://youtu.be/Wnk_pArBylM?si=mGezzXNyOANECx6U"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Sanfoundry",
+        "heading": "SE MCQ Practice Bank",
+        "description": "1000+ Software Engineering MCQs with answers.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Sanfoundry SE MCQs",
+            "url": "https://www.sanfoundry.com/software-engineering-questions-answers/"
+          }
+        ]
+      },
+      {
+        "category": "Practice · GeeksForGeeks",
+        "heading": "SE Quiz & Articles",
+        "description": "Topic-wise SE quizzes and explanations.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open GFG SE Section",
+            "url": "https://www.geeksforgeeks.org/software-engineering/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "web-development",
+    "name": "Web Development",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "Traversy Media · HTML, CSS & JavaScript",
+        "items": [
+          {
+            "title": "HTML & CSS Crash Course",
+            "description": "",
+            "link": "Open HTML Crash Course",
+            "url": "https://www.youtube.com/watch?v=UB1O30fR-EE"
+          },
+          {
+            "title": "JavaScript Crash Course for Beginners",
+            "description": "",
+            "link": "Open JavaScript Crash Course",
+            "url": "https://www.youtube.com/watch?v=hdI2bqOjy3c"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Code With Harry & Apna College",
+        "items": [
+          {
+            "title": "Code With Harry · HTML + CSS Full Course in Hindi",
+            "description": "",
+            "link": "Open CWH Web Dev Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLu0W_9lII9agiCUZYRsvtGTXdxkzPyItg"
+          },
+          {
+            "title": "Apna College · JavaScript in Hindi",
+            "description": "",
+            "link": "Open Apna College JS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLGjplNEQ1it_oTvuLRNqXfz_v_0pq6unW"
+          }
+        ]
+      },
+      {
+        "category": "Practice · freeCodeCamp",
+        "heading": "Responsive Web Design Certification",
+        "description": "Responsive Web Design Certification (Latest 2025-26).",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open freeCodeCamp Responsive Web Design",
+            "url": "https://www.freecodecamp.org/learn/responsive-web-design-v9"
+          }
+        ]
+      },
+      {
+        "category": "Practice · The Odin Project",
+        "heading": "Full Stack Web Dev Path",
+        "description": "Project-based full stack learning. Completely free.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Odin Project Foundations",
+            "url": "https://www.theodinproject.com/paths/foundations/courses/foundations"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "networks-cloud",
+    "name": "Computer Networks & Cloud Computing",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "NetworkChuck & PowerCert",
+        "items": [
+          {
+            "title": "NetworkChuck · Free CCNA Full Course Playlist",
+            "description": "",
+            "link": "Open NetworkChuck CCNA Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P"
+          },
+          {
+            "title": "PowerCert · Animated Networking Concepts",
+            "description": "",
+            "link": "Open PowerCert Networking Playlist",
+            "url": "https://www.youtube.com/playlist?list=PL7zRJGi6nMRzHkyXpGZJg3KfRSCrF15Jg"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Gate Smashers & Geeky Hub",
+        "items": [
+          {
+            "title": "Gate Smashers · Complete CN Course in Hindi",
+            "description": "",
+            "link": "Open Gate Smashers CN Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_"
+          },
+          {
+            "title": "Geeky Hub · CN Full Playlist",
+            "description": "",
+            "link": "Open Geeky's Hub CN Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLKWMn2eUhI2Bf5bp3hrK02hBdEGqTQRBB"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Cisco Packet Tracer",
+        "heading": "Free Network Simulator",
+        "description": "Build and test real network topologies for free.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Cisco Packet Tracer",
+            "url": "https://www.netacad.com/courses/packet-tracer"
+          }
+        ]
+      },
+      {
+        "category": "Practice · GeeksForGeeks",
+        "heading": "Computer Networks Quiz",
+        "description": "Topic-wise CN MCQs on OSI, TCP/IP, routing and more.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open GFG CN Practice",
+            "url": "https://www.geeksforgeeks.org/computer-network-tutorials/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ai-ml-analytics",
+    "name": "AI / Machine Learning & Data Analytics",
+    "weight": 10,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "StatQuest & freeCodeCamp",
+        "items": [
+          {
+            "title": "StatQuest · ML Concepts Clearly Explained Playlist",
+            "description": "",
+            "link": "Open StatQuest ML Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF"
+          },
+          {
+            "title": "freeCodeCamp · Machine Learning Full Course",
+            "description": "",
+            "link": "Open ML Full Course (freeCodeCamp)",
+            "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Krish Naik & CampusX",
+        "items": [
+          {
+            "title": "Krish Naik · Machine Learning Full Playlist in Hindi",
+            "description": "",
+            "link": "Open Krish Naik ML Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe"
+          },
+          {
+            "title": "CampusX · Data Science in Hindi",
+            "description": "",
+            "link": "Open CampusX DS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Kaggle",
+        "heading": "Free ML Courses + Real Datasets",
+        "description": "Hands-on ML practice with real-world datasets.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Kaggle Learn",
+            "url": "https://www.kaggle.com/learn"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Google Colab",
+        "heading": "Free GPU Notebooks",
+        "description": "Run Python and ML code in a browser. No setup needed.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Google Colab",
+            "url": "https://colab.research.google.com"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "operating-systems",
+    "name": "Operating Systems",
+    "weight": 5,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "Neso Academy & freeCodeCamp",
+        "items": [
+          {
+            "title": "Neso Academy · Operating Systems Complete Playlist",
+            "description": "",
+            "link": "Open Neso Academy OS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O"
+          },
+          {
+            "title": "freeCodeCamp · OS Full Course",
+            "description": "",
+            "link": "Open freeCodeCamp OS Course",
+            "url": "https://youtu.be/yK1uBHPdp30?si=kJYaRH61nSn6PrvF"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Gate Smashers & Recluze",
+        "items": [
+          {
+            "title": "Gate Smashers · Full OS Course in Hindi",
+            "description": "",
+            "link": "Open Gate Smashers OS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p"
+          },
+          {
+            "title": "Recluze · OS Playlist in Urdu",
+            "description": "",
+            "link": "Open Recluze OS Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLnd7R4Mcw3rLVqVWxTlC99FeDbzjJZO-F"
+          }
+        ]
+      },
+      {
+        "category": "Practice · GeeksForGeeks",
+        "heading": "OS MCQ Practice",
+        "description": "Topic-wise quizzes on process, memory and scheduling.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open GFG OS Quiz",
+            "url": "https://www.geeksforgeeks.org/quizzes/quiz-on-operating-system-basics/"
+          }
+        ]
+      },
+      {
+        "category": "Practice · Sanfoundry",
+        "heading": "OS MCQ Bank",
+        "description": "1000+ OS multiple choice questions with answers.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open Sanfoundry OS MCQs",
+            "url": "https://www.sanfoundry.com/operating-system-questions-answers/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cyber-security",
+    "name": "Cyber Security",
+    "weight": 5,
+    "groups": [
+      {
+        "category": "YouTube · English",
+        "heading": "John Hammond & NetworkChuck",
+        "items": [
+          {
+            "title": "John Hammond · Ethical Hacking & CTF Walkthroughs",
+            "description": "",
+            "link": "Open John Hammond Security Playlist",
+            "url": "https://www.youtube.com/playlist?list=PL1H1sBF1VAKVoU6Q2u7BBGPsnkn-rajlp"
+          },
+          {
+            "title": "NetworkChuck · Ethical Hacking Full Course Playlist",
+            "description": "",
+            "link": "Open NetworkChuck Hacking Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLIhvC56v63IIJZRa3lzK6IeBQOH_VFjUQ"
+          }
+        ]
+      },
+      {
+        "category": "YouTube · Hindi / Urdu",
+        "heading": "Bitten Tech & Gate Smashers",
+        "items": [
+          {
+            "title": "Bitten Tech · Ethical Hacking in Hindi (Beginner Friendly)",
+            "description": "",
+            "link": "Open Bitten Tech Playlists",
+            "url": "https://www.youtube.com/@BittenTech/playlists"
+          },
+          {
+            "title": "Gate Smashers · Security & CN Security in Hindi",
+            "description": "",
+            "link": "Open Gate Smashers Security Playlist",
+            "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_"
+          }
+        ]
+      },
+      {
+        "category": "Practice · TryHackMe",
+        "heading": "Hands-on Cyber Security Labs",
+        "description": "Beginner-friendly guided labs. Pre-Security Path.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open TryHackMe Pre-Security Path",
+            "url": "https://tryhackme.com/path/outline/presecurity"
+          }
+        ]
+      },
+      {
+        "category": "Practice · PortSwigger",
+        "heading": "Web Security Academy · Free Labs",
+        "description": "Hands-on labs for SQLi, XSS, CSRF and more.",
+        "items": [
+          {
+            "title": "",
+            "description": "",
+            "link": "Open PortSwigger All Labs",
+            "url": "https://portswigger.net/web-security/all-labs"
+          }
+        ]
+      }
+    ]
+  }
+]

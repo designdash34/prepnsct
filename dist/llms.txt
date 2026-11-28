@@ -5,6 +5,7 @@
 ## Main pages
 - [Home](https://prepnsct.vercel.app/): Overview of study resources and how practice works.
 - [Syllabus](https://prepnsct.vercel.app/syllabus/): Competency areas, named topics and paper weightage.
+- [Resources](https://prepnsct.vercel.app/resources/): Video courses and practice links for all 10 NSCT subjects.
 - [Practice](https://prepnsct.vercel.app/practice/): Build subject-wise or timed mixed practice sets.
 - [Exam guide](https://prepnsct.vercel.app/exam-guide/): Study approach and common questions.
 - [About](https://prepnsct.vercel.app/about/): About the independent study project.

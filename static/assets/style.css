@@ -760,7 +760,7 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
   .syl-contents ol{grid-template-columns:repeat(2,minmax(0,1fr))}
   .syl-contents a{height:100%}
   .foot-grid{grid-template-columns:1fr}
-  .top{position:static}
+   .top{position:sticky;top:0}
   .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0}
   .nav-toggle{display:inline-flex}
   .bar nav#primary-nav{grid-column:1/-1;display:none;flex-direction:column;align-items:stretch;justify-content:initial;width:100%;gap:0;margin-top:.25rem;padding:.35rem 0 .7rem;border-top:1px solid var(--line)}
@@ -929,9 +929,41 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
 .prompt-copy-status{min-height:1.3em;color:var(--muted);font-size:.8rem}
 .prompt-text{max-width:82ch;margin:0;padding:1.2rem 1.3rem;overflow-wrap:anywhere;white-space:pre-wrap;border:1px solid var(--line);border-radius:12px;background:var(--paper);font:400 .9rem/1.65 var(--sans)}
 
+.resources-page{max-width:1040px}
+.resources-page>h1{max-width:15ch;margin-bottom:.75rem}
+.resources-lede{max-width:60ch;margin:0 0 .45rem;color:var(--muted);font-size:1.12rem}
+.resource-source{margin:0 0 2.2rem;color:var(--muted);font-size:.87rem}
+.resource-source a{font-weight:600}
+.resource-index{display:block;width:100%;margin:0 0 3.5rem;padding:1.4rem 1.5rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.resource-index h2{margin:0 0 .85rem;font:700 1.25rem/1.25 var(--sans);letter-spacing:-.03em}
+.resource-index ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.6rem;margin:0;padding:0;list-style:none}
+.resource-index li{border-top:1px solid var(--line)}
+.resource-index a{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;align-items:center;gap:.55rem;min-height:3.3rem;padding:.45rem .25rem;text-decoration:none}
+.resource-index a:hover{background:var(--hl)}
+.resource-index a>span{color:var(--muted);font:600 .74rem var(--mono);font-variant-numeric:tabular-nums}
+.resource-index a strong{font-size:.88rem;line-height:1.3}
+.resource-index a b{font-size:.82rem;white-space:nowrap}
+.resource-subject{padding:0 0 3.1rem;scroll-margin-top:1.5rem}
+.resource-subject+ .resource-subject{padding-top:2rem;border-top:1px solid var(--line)}
+.resource-subject>header{margin-bottom:1.15rem}
+.resource-subject>header>p{margin:0 0 .35rem;color:var(--muted);font:600 .73rem var(--mono);letter-spacing:.025em}
+.resource-subject>header h2{max-width:27ch;margin:0;font:700 clamp(1.65rem,3.2vw,2.25rem)/1.13 var(--sans);letter-spacing:-.05em}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.resource-group{min-width:0;padding:1.2rem 1.25rem;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.resource-category{display:inline-block;margin:0 0 .75rem;padding:.25rem .55rem;border-radius:4px;background:var(--hl);color:var(--ink);font-size:.72rem;font-weight:700}
+.resource-group h3{margin:0 0 .55rem;font:700 1.08rem/1.3 var(--sans);letter-spacing:-.025em}
+.resource-group-description{margin:0 0 .55rem;color:var(--muted);font-size:.87rem;line-height:1.5}
+.resource-group ul{display:grid;gap:.6rem;margin:.75rem 0 0;padding:0;list-style:none}
+.resource-group li{min-width:0}
+.resource-group li p{margin:0 0 .3rem;color:var(--muted);font-size:.84rem;line-height:1.45}
+.resource-group li .resource-item-description{font-size:.79rem}
+.resource-group li a{display:inline-block;font-size:.88rem;font-weight:600;text-decoration-thickness:1px}
+.resource-group li a span{display:inline-block;margin-left:.15rem;font-size:.75em}
+
 @media (max-width:860px){
   .prompt-index{width:100%;gap:0;justify-content:initial}
   .prompt-index a{font-size:inherit}
+  .resource-grid{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .prompt-index ol{grid-template-columns:1fr}
@@ -942,6 +974,10 @@ nav.syl-contents a[aria-current="true"]{box-shadow:inset 3px 0 var(--accent)}
   .prompt-entry-heading strong{font-size:.98rem}
   .prompt-entry-body{padding-left:0}
   .prompt-text{padding:1rem;font-size:.84rem}
+  .resource-index{padding:1rem}
+  .resource-index ol{grid-template-columns:1fr}
+  .resource-subject{padding-bottom:2.4rem}
+  .resource-group{padding:1rem}
 }
 
 @media (max-width:560px){
