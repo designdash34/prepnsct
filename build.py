@@ -13,7 +13,7 @@ PROMPTS_PDF_AVAILABLE = os.path.isfile(PROMPTS_PDF_SOURCE) or os.path.isfile(PRO
 # ---------------- CHANGE THESE ----------------
 CFG = {
     "name": "PrepNSCT",                      # site name (brand)
-    "domain": "https://example.com",         # your final domain, no trailing slash
+    "domain": "https://prepnsct.vercel.app",  # your final domain, no trailing slash
     "exam": "HEC National Skill Competency Test",
     "exam_short": "HEC NSCT",
     "email": "mouzan.ai.dev@gmail.com",
@@ -22,7 +22,6 @@ CFG = {
     "logo": "Prep<em>NSCT</em>",             # logo text; <em> part is shown in the accent italic
     "theme": "#F6F2E8",
 }
-SITE_URL = "https://prepnsct.vercel.app"
 # ----------------------------------------------
 
 E = html.escape
@@ -660,8 +659,11 @@ for s in subjects:
         f'<button class="subject-more" id="subject-more" type="button" hidden>Show more questions</button></div>'
         f'</section></section>'
     )
+    subject_title = f"{s['name']} MCQs for {CFG['exam_short']} with Answers | {NAME}"
+    if s["slug"] in {"programming", "software-engineering"}:
+        subject_title = f"{s['name']} MCQs | {CFG['exam_short']} | {NAME}"
     write(f"subjects/{s['slug']}/index.html", layout(f"/subjects/{s['slug']}/",
-          f"{s['name']} MCQs for {CFG['exam_short']} with Answers | {NAME}",
+          subject_title,
           f"{s['name']} practice for {CFG['exam_short']}: topics, {s['weight']}% weightage and MCQs with explanations.",
           body, app="subject"))
 
@@ -843,8 +845,8 @@ js_s = [{
 } for s in subjects]
 write("assets/questions.js", "window.SUBJECTS=" + json.dumps(js_s, ensure_ascii=False) + ";window.QUESTIONS=" + json.dumps(js_q, ensure_ascii=False) + ";")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-      "".join(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
-write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
+      "".join(f"<url><loc>{DOM}{u}</loc><lastmod>{today}</lastmod></url>" for u in PAGES) + "</urlset>")
+write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /dashboard/\n\nSitemap: {DOM}/sitemap.xml\n")
 if CFG["adsense"]:
     write("ads.txt", f"google.com, {CFG['adsense'].replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
 if excluded_questions:
