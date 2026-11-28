@@ -828,6 +828,7 @@ write("404.html", layout("/404.html", f"Page not found | {NAME}", "Page not foun
 
 # ---------- ASSETS ----------
 shutil.copytree(f"{R}/static", OUT, dirs_exist_ok=True)
+shutil.copytree(f"{R}/public", OUT, dirs_exist_ok=True)
 if os.path.isfile(PROMPTS_PDF_SOURCE):
     shutil.copy2(PROMPTS_PDF_SOURCE, PROMPTS_PDF_OUTPUT)
 js_q = [{
