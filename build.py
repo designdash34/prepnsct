@@ -535,7 +535,7 @@ write("practice/index.html", layout("/practice/", f"{CFG['exam_short']} Practice
       f'<p class="work-kicker"><span></span>Practice</p><h1>Build your set</h1>'
       f'<p class="lede">Pick a subject, a question style and a length. Subject practice is untimed; all-subject sets of 20 or more are timed mocks weighted like the paper.</p>'
       f'</header><div class="practice-divider"></div><div id="practice-app">'
-      f'<noscript><p>This page needs JavaScript. You can also read questions on the <a href="/syllabus/">syllabus page</a>.</p></noscript>'
+      f'<noscript><p>This page needs JavaScript. You can also read questions on the <a href="/subjects/">subject pages</a>.</p></noscript>'
       f'</div></section>',
       app=True))
 write("dashboard/index.html", layout("/dashboard/", f"Your Progress | {NAME}", "See which question styles you have practised and which to revisit. Saved in this browser only.",
